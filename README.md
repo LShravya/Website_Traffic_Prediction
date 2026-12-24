@@ -23,10 +23,6 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Activation is not required. You can also double-click `run_dashboard.bat`; it creates the environment if needed, installs the requirements and starts the dashboard.
-
-If `python --version` says Python is not found, install Python 3.12 from [python.org](https://www.python.org/downloads/windows/) and select **Add python.exe to PATH** in the installer. Close and reopen PowerShell afterwards.
-
 ## Use the dashboard
 
 1. Upload a CSV containing a date column and a numeric daily visitor/traffic column.
